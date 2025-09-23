@@ -1,0 +1,406 @@
+[
+    {
+        "pid": "3932899",
+        "images": [
+            {
+                "image_id": "3932899_02834799",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/3932899_02834799.nii.gz"
+            },
+            {
+                "image_id": "3932899_18102901",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/3932899_18102901.nii.gz"
+            },
+            {
+                "image_id": "3932899_34902854",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/3932899_34902854.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/3932899_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/3932899_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/3932899_page_1_bone.png"
+            }
+        ]
+    },
+    {
+        "pid": "4142698",
+        "images": [
+            {
+                "image_id": "4142698_08066380",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142698_08066380.nii.gz"
+            },
+            {
+                "image_id": "4142698_33025693",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142698_33025693.nii.gz"
+            },
+            {
+                "image_id": "4142698_72505992",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142698_72505992.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142698_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142698_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142698_page_1_bone.png"
+            }
+        ]
+    },
+    {
+        "pid": "4142719",
+        "images": [
+            {
+                "image_id": "4142719_23663587",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142719_23663587.nii.gz"
+            },
+            {
+                "image_id": "4142719_55737237",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142719_55737237.nii.gz"
+            },
+            {
+                "image_id": "4142719_60667863",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142719_60667863.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142719_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142719_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142719_page_1_bone.png"
+            }
+        ]
+    },
+    {
+        "pid": "4142720",
+        "images": [
+            {
+                "image_id": "4142720_02396984",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142720_02396984.nii.gz"
+            },
+            {
+                "image_id": "4142720_09329490",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142720_09329490.nii.gz"
+            },
+            {
+                "image_id": "4142720_34272452",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142720_34272452.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142720_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142720_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142720_page_1_bone.png"
+            }
+        ]
+    },
+    {
+        "pid": "4142723",
+        "images": [
+            {
+                "image_id": "4142723_64441878",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142723_64441878.nii.gz"
+            },
+            {
+                "image_id": "4142723_73274073",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142723_73274073.nii.gz"
+            },
+            {
+                "image_id": "4142723_88299317",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142723_88299317.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142723_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142723_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142723_page_1_bone.png"
+            }
+        ]
+    },
+    {
+        "pid": "4142739",
+        "images": [
+            {
+                "image_id": "4142739_04457977",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142739_04457977.nii.gz"
+            },
+            {
+                "image_id": "4142739_06762858",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142739_06762858.nii.gz"
+            },
+            {
+                "image_id": "4142739_32046347",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142739_32046347.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142739_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142739_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142739_page_1_bone.png"
+            }
+        ]
+    },
+    {
+        "pid": "4142743",
+        "images": [
+            {
+                "image_id": "4142743_65024685",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142743_65024685.nii.gz"
+            },
+            {
+                "image_id": "4142743_67929694",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142743_67929694.nii.gz"
+            },
+            {
+                "image_id": "4142743_69018189",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142743_69018189.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142743_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142743_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142743_page_1_bone.png"
+            }
+        ]
+    },
+    {
+        "pid": "4142781",
+        "images": [
+            {
+                "image_id": "4142781_32690109",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142781_32690109.nii.gz"
+            },
+            {
+                "image_id": "4142781_49260985",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142781_49260985.nii.gz"
+            },
+            {
+                "image_id": "4142781_66599482",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142781_66599482.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142781_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142781_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142781_page_1_bone.png"
+            }
+        ]
+    },
+    {
+        "pid": "4142809",
+        "images": [
+            {
+                "image_id": "4142809_66568666",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142809_66568666.nii.gz"
+            },
+            {
+                "image_id": "4142809_76113680",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142809_76113680.nii.gz"
+            },
+            {
+                "image_id": "4142809_78109633",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142809_78109633.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142809_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142809_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142809_page_1_bone.png"
+            }
+        ]
+    },
+    {
+        "pid": "4142815",
+        "images": [
+            {
+                "image_id": "4142815_16444563",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142815_16444563.nii.gz"
+            },
+            {
+                "image_id": "4142815_59395198",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142815_59395198.nii.gz"
+            },
+            {
+                "image_id": "4142815_94277122",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142815_94277122.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142815_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142815_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142815_page_1_bone.png"
+            }
+        ]
+    },
+    {
+        "pid": "4142818",
+        "images": [
+            {
+                "image_id": "4142818_32040311",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142818_32040311.nii.gz"
+            },
+            {
+                "image_id": "4142818_61127349",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142818_61127349.nii.gz"
+            },
+            {
+                "image_id": "4142818_89525845",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142818_89525845.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142818_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142818_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142818_page_1_bone.png"
+            }
+        ]
+    },
+    {
+        "pid": "4142832",
+        "images": [
+            {
+                "image_id": "4142832_00655540",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142832_00655540.nii.gz"
+            },
+            {
+                "image_id": "4142832_19154214",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142832_19154214.nii.gz"
+            },
+            {
+                "image_id": "4142832_20770957",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142832_20770957.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142832_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142832_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142832_page_1_bone.png"
+            }
+        ]
+    },
+    {
+        "pid": "4142842",
+        "images": [
+            {
+                "image_id": "4142842_26218397",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142842_26218397.nii.gz"
+            },
+            {
+                "image_id": "4142842_76270412",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142842_76270412.nii.gz"
+            },
+            {
+                "image_id": "4142842_87782871",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142842_87782871.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142842_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142842_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142842_page_1_bone.png"
+            }
+        ]
+    },
+    {
+        "pid": "4142851",
+        "images": [
+            {
+                "image_id": "4142851_70962765",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142851_70962765.nii.gz"
+            },
+            {
+                "image_id": "4142851_80391794",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142851_80391794.nii.gz"
+            },
+            {
+                "image_id": "4142851_97432316",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142851_97432316.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142851_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142851_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142851_page_1_bone.png"
+            }
+        ]
+    },
+    {
+        "pid": "4142852",
+        "images": [
+            {
+                "image_id": "4142852_15632792",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142852_15632792.nii.gz"
+            },
+            {
+                "image_id": "4142852_47590916",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142852_47590916.nii.gz"
+            },
+            {
+                "image_id": "4142852_54524719",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142852_54524719.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142852_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142852_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142852_page_1_bone.png"
+            }
+        ]
+    },
+    {
+        "pid": "4142869",
+        "images": [
+            {
+                "image_id": "4142869_26893957",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142869_26893957.nii.gz"
+            },
+            {
+                "image_id": "4142869_28740301",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142869_28740301.nii.gz"
+            },
+            {
+                "image_id": "4142869_73509224",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142869_73509224.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142869_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142869_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142869_page_1_bone.png"
+            }
+        ]
+    },
+    {
+        "pid": "4142881",
+        "images": [
+            {
+                "image_id": "4142881_00126101",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142881_00126101.nii.gz"
+            },
+            {
+                "image_id": "4142881_16822360",
+                "image_nifti_path": "/mnt/gptdata/gongping/data/yhd/fc_san/data10/CTA/CTA20250326002/batch3/image_int16/4142881_16822360.nii.gz"
+            }
+        ],
+        "page_png_paths": [
+            {
+                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142881_page_1_soft_tissue.png",
+                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142881_page_1_wide.png",
+                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/4142881_page_1_bone.png"
+            }
+        ]
+    }
+]
