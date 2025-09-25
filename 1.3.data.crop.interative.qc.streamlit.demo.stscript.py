@@ -174,14 +174,14 @@ with st.sidebar:
     st.divider()
     # --- NEW: HU Window Selection ---
     st.header("Display Options")
-    st.button("Soft Tissue", on_click=set_hu_window, args=('soft_tissue',), use_container_width=True, type="primary" if st.session_state.hu_window == 'soft_tissue' else 'secondary')
-    st.button("Wide Window", on_click=set_hu_window, args=('wide',), use_container_width=True, type="primary" if st.session_state.hu_window == 'wide' else 'secondary')
-    st.button("Bone", on_click=set_hu_window, args=('bone',), use_container_width=True, type="primary" if st.session_state.hu_window == 'bone' else 'secondary')
+    st.button("Soft Tissue", on_click=set_hu_window, args=('soft_tissue',), type="primary" if st.session_state.hu_window == 'soft_tissue' else 'secondary')
+    st.button("Wide Window", on_click=set_hu_window, args=('wide',), type="primary" if st.session_state.hu_window == 'wide' else 'secondary')
+    st.button("Bone", on_click=set_hu_window, args=('bone',), type="primary" if st.session_state.hu_window == 'bone' else 'secondary')
 
     st.divider()
     st.header("History Management")
-    st.button("Reload Progress", on_click=load_data_and_progress, use_container_width=True)
-    if st.button("Clean History", use_container_width=True, type="secondary"):
+    st.button("Reload Progress", on_click=load_data_and_progress)
+    if st.button("Clean History", type="secondary"):
         st.session_state.confirm_delete = True
     if st.session_state.get('confirm_delete'):
         # ... (confirmation logic remains the same)
@@ -212,7 +212,7 @@ else:
         if image_path.exists():
             image = Image.open(image_path)
             highlighted_image = highlight_image_row(image, current_row_on_page)
-            st.image(highlighted_image, use_container_width=True)
+            st.image(highlighted_image)
         else:
             st.error(f"Image not found at path: {image_path}.")
 
@@ -220,12 +220,12 @@ else:
         st.subheader("Navigation")
         # --- NEW: Last Image / Next Image buttons ---
         img_nav_cols = st.columns(2)
-        img_nav_cols[0].button("⬅️ Last Image", on_click=go_to_previous_image, use_container_width=True)
-        img_nav_cols[1].button("Next Image ➡️", on_click=advance_to_next_image, use_container_width=True)
+        img_nav_cols[0].button("⬅️ Last Image", on_click=go_to_previous_image)
+        img_nav_cols[1].button("Next Image ➡️", on_click=advance_to_next_image)
 
         subj_nav_cols = st.columns(2)
-        subj_nav_cols[0].button("⬅️ Last Subject", on_click=prev_subject, use_container_width=True)
-        subj_nav_cols[1].button("Next Subject ➡️", on_click=next_subject, use_container_width=True)
+        subj_nav_cols[0].button("⬅️ Last Subject", on_click=prev_subject)
+        subj_nav_cols[1].button("Next Subject ➡️", on_click=next_subject)
         
         st.divider()
 
@@ -250,16 +250,16 @@ else:
         mod_cols = st.columns(4)
         modalities = ["CTA", "CTV", "CTN", "CT other"]
         for i, mod in enumerate(modalities):
-            mod_cols[i].button(mod, on_click=set_label, args=("modality", mod), use_container_width=True, type=get_button_type("modality", mod))
+            mod_cols[i].button(mod, on_click=set_label, args=("modality", mod), type=get_button_type("modality", mod))
 
         st.write("**Body Part Start**")
         start_cols = st.columns(6)
         body_parts = ["head", "neck", "chest", "legs", "foot", "others"]
         for i, part in enumerate(body_parts):
-            start_cols[i].button(part, key=f"start_{part}", on_click=set_label, args=("body_part_start", part), use_container_width=True, type=get_button_type("body_part_start", part))
+            start_cols[i].button(part, key=f"start_{part}", on_click=set_label, args=("body_part_start", part), type=get_button_type("body_part_start", part))
 
         st.write("**Body Part End**")
         end_cols = st.columns(6)
         for i, part in enumerate(body_parts):
-            end_cols[i].button(part, key=f"end_{part}", on_click=set_label, args=("body_part_end", part), use_container_width=True, type=get_button_type("body_part_end", part))
+            end_cols[i].button(part, key=f"end_{part}", on_click=set_label, args=("body_part_end", part), type=get_button_type("body_part_end", part))
 

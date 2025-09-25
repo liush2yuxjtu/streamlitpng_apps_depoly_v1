@@ -169,20 +169,20 @@ with st.sidebar:
 
     st.divider()
     st.header("显示选项")
-    st.button("软组织窗", on_click=set_hu_window, args=('soft_tissue',), use_container_width=True, type="primary" if st.session_state.hu_window == 'soft_tissue' else 'secondary')
-    st.button("宽窗", on_click=set_hu_window, args=('wide',), use_container_width=True, type="primary" if st.session_state.hu_window == 'wide' else 'secondary')
-    st.button("骨窗", on_click=set_hu_window, args=('bone',), use_container_width=True, type="primary" if st.session_state.hu_window == 'bone' else 'secondary')
+    st.button("软组织窗", on_click=set_hu_window, args=('soft_tissue',), type="primary" if st.session_state.hu_window == 'soft_tissue' else 'secondary')
+    st.button("宽窗", on_click=set_hu_window, args=('wide',), type="primary" if st.session_state.hu_window == 'wide' else 'secondary')
+    st.button("骨窗", on_click=set_hu_window, args=('bone',), type="primary" if st.session_state.hu_window == 'bone' else 'secondary')
 
     st.divider()
     st.header("历史记录管理")
-    st.button("重新加载进度", on_click=load_data_and_progress, use_container_width=True)
-    if st.button("清除历史记录", use_container_width=True, type="secondary"):
+    st.button("重新加载进度", on_click=load_data_and_progress)
+    if st.button("清除历史记录", type="secondary"):
         st.session_state.confirm_delete = True
     if st.session_state.get('confirm_delete'):
         st.warning("⚠️ 您确定要删除所有标注吗？此操作无法撤销。")
         col1, col2 = st.columns(2)
-        col1.button("确认，全部删除", on_click=clean_history, use_container_width=True, type="primary")
-        if col2.button("取消", use_container_width=True):
+        col1.button("确认，全部删除", on_click=clean_history, type="primary")
+        if col2.button("取消"):
             st.session_state.confirm_delete = False
             st.rerun()
 
@@ -209,20 +209,18 @@ else:
         if image_path.exists():
             image = Image.open(image_path)
             highlighted_image = highlight_image_row(image, current_row_on_page)
-            st.image(highlighted_image, use_container_width=True)
+            st.image(highlighted_image)
         else:
             st.error(f"图像路径不存在: {image_path}。")
 
     with col2:
         st.subheader("图像导航")
-        img_nav_cols = st.columns(2)
-        img_nav_cols[0].button("⬅️ 上一张图", on_click=go_to_previous_image, use_container_width=True)
-        img_nav_cols[1].button("下一张图 ➡️", on_click=advance_to_next_image, use_container_width=True)
-        
-        st.subheader("受试者导航")
+        img_nav_cols[0].button("⬅️ 上一张图", on_click=go_to_previous_image)
+        img_nav_cols[1].button("下一张图 ➡️", on_click=advance_to_next_image)
+
         subj_nav_cols = st.columns(2)
-        subj_nav_cols[0].button("⬅️ 上一个受试者", on_click=prev_subject, use_container_width=True)
-        subj_nav_cols[1].button("下一个受试者 ➡️", on_click=next_subject, use_container_width=True)
+        subj_nav_cols[0].button("⬅️ 上一个受试者", on_click=prev_subject)
+        subj_nav_cols[1].button("下一个受试者 ➡️", on_click=next_subject)
         
         st.divider()
 
@@ -244,15 +242,15 @@ else:
         mod_cols = st.columns(4)
         modalities = ["CTA", "CTV", "CTN", "CT 其他"]
         for i, mod in enumerate(modalities):
-            mod_cols[i].button(mod, on_click=set_label, args=("modality", mod), use_container_width=True, type=get_button_type("modality", mod))
+            mod_cols[i].button(mod, on_click=set_label, args=("modality", mod), type=get_button_type("modality", mod))
 
         st.write("**身体部位 (起)**")
         start_cols = st.columns(3)
         body_parts = ["头部", "颈部", "胸部", "腿部", "足部", "其他"]
         for i, part in enumerate(body_parts):
-            start_cols[i % 3].button(part, key=f"start_{part}", on_click=set_label, args=("body_part_start", part), use_container_width=True, type=get_button_type("body_part_start", part))
+            start_cols[i % 3].button(part, key=f"start_{part}", on_click=set_label, args=("body_part_start", part), type=get_button_type("body_part_start", part))
 
         st.write("**身体部位 (止)**")
         end_cols = st.columns(3)
         for i, part in enumerate(body_parts):
-            end_cols[i % 3].button(part, key=f"end_{part}", on_click=set_label, args=("body_part_end", part), use_container_width=True, type=get_button_type("body_part_end", part))
+            end_cols[i % 3].button(part, key=f"end_{part}", on_click=set_label, args=("body_part_end", part), type=get_button_type("body_part_end", part))
