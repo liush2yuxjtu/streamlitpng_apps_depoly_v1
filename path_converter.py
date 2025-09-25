@@ -58,13 +58,22 @@ def convert_paths_in_json(json_file_path, base_path=None, to_absolute=True):
         """递归转换JSON结构中的所有路径"""
         if isinstance(obj, dict):
             for key, value in obj.items():
-                if key.endswith('_path') or key.endswith('_paths') or key == 'image_nifti_path':
-                    # 检查是否为路径字段
+                # 检查是否为路径字段
+                # 包含常见路径字段名：以_path或_paths结尾，或特定路径键名
+                is_path_key = (key.endswith('_path') or 
+                              key.endswith('_paths') or 
+                              key == 'image_nifti_path' or
+                              key in ['soft_tissue', 'wide', 'bone'])
+                
+                if is_path_key:
                     if isinstance(value, str):
                         obj[key] = convert_path(value)
                     elif isinstance(value, list):
                         # 如果是路径列表
                         obj[key] = [convert_path(path) for path in value]
+                    elif isinstance(value, dict):
+                        # 如果是包含路径的字典
+                        convert_recursive(value)
                 else:
                     convert_recursive(value)
         elif isinstance(obj, list):

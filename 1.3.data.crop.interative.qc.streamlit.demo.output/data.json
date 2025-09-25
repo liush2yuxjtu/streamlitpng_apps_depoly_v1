@@ -17,9 +17,9 @@
         ],
         "page_png_paths": [
             {
-                "soft_tissue": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/3932899_page_1_soft_tissue.png",
-                "wide": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/3932899_page_1_wide.png",
-                "bone": "/mnt/users/notebooks/1/2/maisi_pretrain_finetune/1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/3932899_page_1_bone.png"
+                "soft_tissue": "1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/3932899_page_1_soft_tissue.png",
+                "wide": "1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/3932899_page_1_wide.png",
+                "bone": "1.3.data.crop.interative.qc.streamlit.demo.output/fake_data/pngs/3932899_page_1_bone.png"
             }
         ]
     },
